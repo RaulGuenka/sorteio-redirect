@@ -98,9 +98,9 @@ export default async function handler(req, res) {
 
   <title>${tituloSafe}</title>
 </head>
-<body>
-  <p>Redirecionando para a página de inscrição...</p>
-  <a href="${destinoSafe}">Clique aqui se não for redirecionado automaticamente.</a>
+<body style="display:flex;flex-direction:column;align-items:center;justify-content:center;height:100vh;margin:0;font-family:sans-serif;background:#fff7f0;">
+  <p style="font-size:1.4rem;font-weight:600;color:#1A1A2E;">Redirecionando para a página de inscrição...</p>
+  <a href="${destinoSafe}" style="font-size:1.1rem;color:#FF6B00;font-weight:600;">Clique aqui se não for redirecionado automaticamente.</a>
 </body>
 </html>`;
 
